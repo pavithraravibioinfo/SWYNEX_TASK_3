@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Dataset passes all input checks.,All checks returned True.,PASS,Cell 10 output
+T02,Empty input,Empty dataset is detected.,Empty dataset detected; 0 rows.,PASS,Cell 11 output
+T03,Missing required column,Missing required column is detected.,normalized_count_cpm identified as missing.,PASS,Cell 12 output
